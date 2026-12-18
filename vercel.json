@@ -1,0 +1,29 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 30
+    }
+  },
+  "regions": [
+    "fra1"
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:action(register|login|logout|session|ping|top|redeem|admin|bonus|ref|rename)",
+      "destination": "/api/index?a=:action"
+    },
+    {
+      "source": "/",
+      "destination": "/api/index?a=page"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/api/index?a=page"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/api/index?a=page"
+    }
+  ]
+}
