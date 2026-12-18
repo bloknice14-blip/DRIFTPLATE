@@ -1,0 +1,13 @@
+{
+  "name": "driftplate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DRIFTPLATE — игра на Vercel Serverless Functions + Turso (LibSQL)",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.0"
+  }
+}
